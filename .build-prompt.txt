@@ -1,0 +1,16 @@
+You are building a premium single-page website for a local business.
+Business: Austin Plumbing (plumbing in Austin TX)
+
+Read CLAUDE.md and design.md in this directory first.
+Build the complete site following every rule in design.md.
+The design.md is your design system — do not deviate.
+
+Steps:
+1. Read CLAUDE.md and design.md
+2. Initialize the project (package.json if React, or just index.html for vanilla)
+3. Build the hero section FIRST — spend the most effort here
+4. Build remaining sections: services, about, testimonials, contact, footer
+5. Ensure mobile responsive at 375px, 768px, 1024px, 1280px
+6. Run through the anti-slop checklist in design.md before finishing
+
+Output the final file structure when done.

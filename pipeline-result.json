@@ -1,0 +1,78 @@
+{
+  "name": "austin-plumbing",
+  "niche": "plumbing",
+  "city": "Austin TX",
+  "track": "auto",
+  "steps": {
+    "scrape": {
+      "status": "complete",
+      "brandData": {
+        "name": "Austin Plumbing",
+        "tagline": "Professional plumbing services in Austin TX",
+        "description": "Austin Plumbing provides expert plumbing services to homes and businesses in Austin TX.",
+        "niche": "plumbing",
+        "city": "Austin TX",
+        "colors": {
+          "primary": "#0F4C75",
+          "secondary": "#1B262C",
+          "accent": "#E77F3C",
+          "background": "#FAFAF8",
+          "surface": "#FFFFFF",
+          "text": "#1B262C",
+          "textMuted": "#6B7280"
+        },
+        "fonts": {
+          "heading": "IBM Plex Serif",
+          "body": "Manrope"
+        },
+        "competitorUrl": "https://www.reliableplumbingaustin.com",
+        "scrapedContent": ""
+      }
+    },
+    "design": {
+      "status": "complete",
+      "path": "/Users/nicholas/eddie/sites/austin-plumbing/design.md"
+    },
+    "assets": {
+      "status": "placeholder",
+      "manifest": {
+        "hero": null,
+        "images": [],
+        "video": null,
+        "frames": [],
+        "status": "placeholder"
+      }
+    },
+    "build": {
+      "status": "built",
+      "result": {
+        "projectDir": "/Users/nicholas/eddie/sites/austin-plumbing",
+        "designMdPath": "/Users/nicholas/eddie/sites/austin-plumbing/design.md",
+        "claudeMdPath": "/Users/nicholas/eddie/sites/austin-plumbing/CLAUDE.md",
+        "buildLog": "Looks like I need your permission to write files in the `sites/austin-plumbing/` directory. Could you approve the write permission so I can create the project files? I need to create ~20 files (config, components, styles).\n\nAlternatively, I can use a subagent with bypass permissions if you'd prefer to let it run unattended.\n",
+        "status": "built"
+      }
+    },
+    "qa": {
+      "status": "failed",
+      "result": {
+        "screenshots": [],
+        "issues": [
+          "Command failed: bun run /Users/nicholas/eddie/src/scripts/site-qa.ts --dir /Users/nicholas/eddie/sites/austin-plumbing\nNo index.html in: /Users/nicholas/eddie/sites/austin-plumbing"
+        ],
+        "passed": false,
+        "status": "failed"
+      }
+    },
+    "deploy": {
+      "status": "failed",
+      "result": {
+        "url": "",
+        "github": "",
+        "status": "failed"
+      }
+    }
+  },
+  "finalUrl": null,
+  "duration": 281581
+}
